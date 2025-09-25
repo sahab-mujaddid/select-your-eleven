@@ -1,0 +1,82 @@
+[
+  {
+    "player-image":"https://i.ibb.co.com/ccPDYkpD/shakib-al-hasan-bangladesh-1140x767.webp",
+    "player-name": "Shakib Al Hasan",
+    "player-country": "Bangladesh",
+    "playing-role": "All-rounder",
+    "batting-style": "Left-handed",
+    "bowling-style": "Left-arm orthodox",
+    "rating": 915,
+    "price": "$125,000 USD"
+  },
+  {
+    "player-image": "https://i.ibb.co.com/S4stJXzb/415496411-929231018566588-2597722085152956394-n.jpg",
+    "player-name": "Tamim Iqbal",
+    "player-country": "Bangladesh",
+    "playing-role": "Batsman",
+    "batting-style": "Left-handed",
+    "bowling-style": "Right-arm off-break",
+    "rating": 890,
+    "price": "$95,000 USD"
+  },
+  {
+    "player-image": "https://i.ibb.co.com/tMfHMFnC/images.jpg",
+    "player-name": "Andre Russell",
+    "player-country": "West Indies",
+    "playing-role": "All-rounder",
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm fast-medium",
+    "rating": 905,
+    "price": "$140,000 USD"
+  },
+  {
+    "player-image": "https://i.ibb.co.com/cKYsF4nY/af27b2c89f840b3d17639d0654994989.jpg",
+    "player-name": "Taskin Ahmed",
+    "player-country": "Bangladesh",
+    "playing-role": "Bowler",
+    "batting-style": "Left-handed",
+    "bowling-style": "Right-arm fast",
+    "rating": 870,
+    "price": "$75,000 USD"
+  },
+  {
+    "player-image": "https://example.com/images/litton.jpg",
+    "player-name": "Litton Das",
+    "player-country": "Bangladesh",
+    "playing-role": "Batsman",
+    "batting-style": "Right-handed",
+    "bowling-style": "N/A",
+    "rating": 885,
+    "price": "$85,000 USD"
+  },
+  {
+    "player-image": "https://example.com/images/hafeez.jpg",
+    "player-name": "Mohammad Hafeez",
+    "player-country": "Pakistan",
+    "playing-role": "All-rounder",
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm off-break",
+    "rating": 855,
+    "price": "$60,000 USD"
+  },
+  {
+    "player-image": "https://example.com/images/narin.jpg",
+    "player-name": "Sunil Narine",
+    "player-country": "West Indies",
+    "playing-role": "All-rounder",
+    "batting-style": "Left-handed",
+    "bowling-style": "Right-arm off-break",
+    "rating": 910,
+    "price": "$110,000 USD"
+  },
+  {
+    "player-image": "https://example.com/images/hales.jpg",
+    "player-name": "Alex Hales",
+    "player-country": "England",
+    "playing-role": "Batsman",
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm medium",
+    "rating": 878,
+    "price": "$90,000 USD"
+  }
+]
